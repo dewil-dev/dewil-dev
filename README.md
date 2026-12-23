@@ -31,6 +31,3 @@ I'm an independent Android ROM builder and Linux enthusiast, working with unoffi
 
 My builds are unofficial. Credit goes to the original ROM teams, AOSP contributors, kernel developers and device maintainers. Check each release for availability, device compatibility and installation instructions.
 
----
-
-<p align="center"><b>Build. Boot. Repeat.</b><br>Powered by Linux. Inspired by Android.</p>
